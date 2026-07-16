@@ -34,8 +34,7 @@ I am a passionate **Software Engineer** specializing in backend development, dat
 ---
 
 ### 🌐 Let's Connect!
-
-*   **LinkedIn:** [linkedin.com/in/your-profile-url](https://linkedin.com/in/your-profile-url)
-*   **Email:** [your.email@example.com](mailto:your.email@example.com)
+**LinkedIn:** [linkedin.com/in/srinivas-nelapatla](https://www.google.com/search?q=https://linkedin.com/in/srinivas-nelapatla)
+**Email:** [srinivasnelapatla7@gmail.com](https://www.google.com/search?q=mailto%3Asrinivasnelapatla7%40gmail.com)
 
 *“Every great developer you know got there by solving problems they were unqualified to solve until they actually did it.”*
